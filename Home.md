@@ -1,1 +1,1 @@
-Welcome to the open wiki!
+Welcome to the Open Appsterdam wiki!
