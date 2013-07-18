@@ -1,9 +1,16 @@
 Welcome to the Open Appsterdam wiki!
 
-## [[Policies]]
+## [[GitHub Help]]
 
-* [[Merging Pull Requests]]
+### [[GitHub Concepts]]
 
-## [[Procedures]]
+### [[Getting Started]]
 
-* [[Expense Reimbursement]]
+### [[Pull Requests]]
+
+
+## [[Policies and Procedures]]
+
+### [[Merging Pull Requests]]
+
+### [[Expense Reimbursement]]
