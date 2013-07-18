@@ -1,5 +1,3 @@
-## [[Policies and Procedures]]
+## [[Merging Pull Requests]]
 
-### [[Merging Pull Requests]]
-
-### [[Expense Reimbursement]]
+## [[Expense Reimbursement]]
