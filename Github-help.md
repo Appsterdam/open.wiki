@@ -5,4 +5,4 @@ Check out the [help](https://github.com/Appsterdam/open/tree/master/help) direct
 
 ## Getting fancy
 
-Make a tutorial for maximizing our use of [[Pull Requests]]
+Close issue [#10](https://github.com/Appsterdam/open/issues/10) by making a tutorial for maximizing our use of [[Pull Requests]]
