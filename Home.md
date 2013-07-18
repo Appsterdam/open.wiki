@@ -2,10 +2,6 @@ Welcome to the Open Appsterdam wiki!
 
 ## [[GitHub Help]]
 
-### [[GitHub Concepts]]
-
-### [[Getting Started]]
-
 ### [[Pull Requests]]
 
 
