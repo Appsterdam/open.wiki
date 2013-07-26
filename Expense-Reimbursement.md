@@ -5,10 +5,10 @@ You need to have an approval beforehand by the Appsterdam treasurer (finance@app
 
 ### Submission Procedure
 
-1. Upon approval you can make the purchase.
-2. When paying ask for a receipt ON THE NAME OF APPSTERDAM, with VAT clearly marked.
-3. Scan the receipt (+ pin bon, not covering receipt details) and send to finance@appsterdam.rs (NO PAPERWARE)
-4. Your reimbursement will follow ASAP.
+1. 1. Upon approval you can make the purchase.
+1. 2. When paying ask for a receipt ON THE NAME OF APPSTERDAM, with VAT% and VAT amount clearly marked. 
+1. 3. Scan the receipt (+ pin bon, not covering receipt details) and send to finance@appsterdam.rs (NO PAPERWARE)
+1. 4. Your reimbursement will follow ASAP.
 
 ### Who to Contact
 
