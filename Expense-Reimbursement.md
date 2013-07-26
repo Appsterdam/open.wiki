@@ -13,6 +13,7 @@ You need to have an approval beforehand by the Appsterdam treasurer (finance@app
 ### Who to Contact
 
 Send requests and inquiries to finance@appsterdam.rs
+
 Martinus Meiborg (mmeiborg)
 
 
