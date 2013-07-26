@@ -1,9 +1,18 @@
 _How to track and submit expenses for reimbursement by the foundation._
 
 ## Tracking Requirements
+You need to have an approval beforehand by the Appsterdam treasurer (finance@appsterdam.rs)
 
 ## Submission Procedure
 
+1. Upon approval you can make the purchase.
+2. When paying ask for a receipt ON THE NAME OF APPSTERDAM, with VAT clearly marked.
+3. Scan the receipt (+ pin bon, not covering receipt details) and send to finance@appsterdam.rs (NO PAPERWARE)
+4. Your reimbursement will follow ASAP.
+
 ## Who to Contact
 
-Martinus Meiborg (GitHub handle should go here)
+Send requests and inquiries to finance@appsterdam.rs
+Martinus Meiborg (mmeiborg)
+
+
