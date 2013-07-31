@@ -9,4 +9,6 @@ Welcome to the Open Appsterdam wiki!
 
 ### [[Merging Pull Requests]]
 
+### [[Removing a file from a repo]]
+
 ### [[Expense Reimbursement]]
