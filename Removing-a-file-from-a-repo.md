@@ -10,6 +10,6 @@ Some visual Git tools might have the option in their interface, so look for it. 
 
 Open your terminal and navigate to the folder of the repo. Then type:
 
-git filter-branch --index-filter 'git rm --cached <file>' HEAD
+``git filter-branch --index-filter 'git rm --cached <file>' HEAD``
 
-Where <file> is the name of the file you want to delete. This will remove the file from the repo, including all the branches.
+Where ``<file>`` is the name of the file you want to delete. This will remove the file from the repo, including all the branches.
