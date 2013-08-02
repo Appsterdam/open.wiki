@@ -1,5 +1,9 @@
 Welcome to the Open Appsterdam wiki!
 
+## [[Resources for Appsterdammers]]
+
+### [[Housing Info]]
+
 ## [[GitHub Help]]
 
 ### [[Pull Requests]]
