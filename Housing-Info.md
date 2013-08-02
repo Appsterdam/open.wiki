@@ -5,7 +5,7 @@ Here you will find a list of resources to help you in your search for housing. F
 * [Amsterdam neighborhoods](http://www.amsterdamsights.com/amsterdam/neighborhoods.html)
 
 ## Can you recommend any hotels?
-* [AirBnB](http://www.airbnb.com/)
+* Try here first: [AirBnB](http://www.airbnb.com/)
 * [Eden Rembrandt Hotel](http://www.edenrembrandtsquarehotel.com/en/overview.aspx) (at Rembrandtplein)
 * [NH Doelen](http://www.nh-hotels.com/nh/en/hotels/the-netherlands/amsterdam/nh-doelen.html) (close to Rembrandtplein) 
 
