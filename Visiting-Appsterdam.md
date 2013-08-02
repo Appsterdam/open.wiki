@@ -24,7 +24,7 @@
 * Museums: There are over 50 of them in Amsterdam alone! If you're going to be here for a while, get the [Museumkaart](http://www.museumkaart.nl/) (Dutch only). [Info in English.](http://www.amsterdam.info/museums/museumkaart/). This allows you free, or low-cost entry to over 30 museums in Amsterdam, and over 200 in all of the Netherlands. 
 
 # Finding Other Appsterdammers
-* We hold events every week including a Weekly Wednesday Lunchtime Lecture, weekly bar meetup on Wednesday evenings, Peer Lab for asking your peers technical questions, Bike Brigade to explore the Netherlands by bike, , monthly speaker training, monthly pitch training, and 2-3 hands-on workshops each month, plus other social gatherings. All events are listed on our [Meetup](http://meetup.appsterdam.rs).
+* We hold events every week including a Weekly Wednesday Lunchtime Lecture, weekly bar meetup on Wednesday evenings, Peer Lab for asking your peers technical questions, Bike Brigade to explore the Netherlands by bike, monthly speaker training, monthly pitch training, and 2-3 hands-on workshops each month, plus other social gatherings. All events are listed on our [Meetup](http://meetup.appsterdam.rs).
 
 # Where can I buy a SIM card?
 Sim cards are available as sim card-only (with subscription) and sim card-only pre-paid. The former is subscription based which still requires a contract to be signed. The latter can be useful if you only need the card for a short period of time and don't want to tied to a contract. Do note that the calling rates on prepaid cards can be slightly higher compared to subscription cards.
