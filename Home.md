@@ -4,6 +4,10 @@ Welcome to the Open Appsterdam wiki!
 
 ### [[Housing Info]]
 
+### [[Visiting Appsterdam]]
+
+### [[Working in Appsterdam]]
+
 ## [[GitHub Help]]
 
 ### [[Pull Requests]]
