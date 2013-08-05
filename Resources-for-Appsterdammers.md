@@ -5,3 +5,5 @@
 ## [[Working in Appsterdam]]
 
 ### [[Job Search]]
+
+## [[Shopping]]
