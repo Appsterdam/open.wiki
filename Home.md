@@ -8,6 +8,8 @@ Welcome to the Open Appsterdam wiki!
 
 ### [[Working in Appsterdam]]
 
+### [[Shopping]]
+
 ## [[GitHub Help]]
 
 ### [[Pull Requests]]
