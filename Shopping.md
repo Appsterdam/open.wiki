@@ -1,4 +1,4 @@
-If you're American and new to the Netherlands, shopping for basic household items can be a challenge when you can't recognize store names. This page is dedicated to helping you find what you need.
+If you're new to the Netherlands, shopping for basic household items can be a challenge when you can't recognize store names. This page is dedicated to helping you find what you need.
 
 Dutch equivalents to American big brand stores:
 
