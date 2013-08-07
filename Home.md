@@ -14,12 +14,12 @@ Welcome to the Open Appsterdam wiki!
 
 ### [[Pull Requests]]
 
+### [[Removing a file from a repo]]
+
 
 ## [[Policies and Procedures]]
 
 ### [[Merging Pull Requests]]
-
-### [[Removing a file from a repo]]
 
 ### [[Expense Reimbursement]]
 
