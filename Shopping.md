@@ -13,6 +13,8 @@ Dutch equivalents to American big brand stores:
 * [Marqt](http://www.marqt.com/), [Biomarkt](http://www.biomarkt.nl/), [Ekoplaza](http://www.ekoplaza.nl/) = Whole Foods
 * [Gamma](https://www.gamma.nl/), [Praxis](http://www.praxis.nl/) = Home Depot
 * [Douglas](http://www.douglas.nl/douglas/) = Sephora
+* [Saturn](http://www.saturn.nl/) = Best Buy
+* [Dobey](http://www.dobey.nl/) = PetSmart
 
 Other helpful links:
 * [Openingstijden.nl](http://www.thuisbezorgd.nl/en/) = Easy search for store opening hours.
