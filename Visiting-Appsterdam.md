@@ -6,9 +6,9 @@
 * Another excellent resource is [Iamsterdam](http://iamsterdam.com), run by the local government. They cover everything from where to stay, how to get around, things to see, etc. 
 
 ## Accommodation
-* People who've visited Amsterdam these past few times have been successful at booking housing through [AirBnB](http://airbnb.com). I would try there first.
-* If you're interested in potentially house-swapping with an Appsterdam, we can put the word out on Twitter and see who responds. Just use the hashtag [#Appsterdam](https://twitter.com/search?q=%23Appsterdam).
-* This [bike rental shop](http://frederic.nl) was something mentioned in Rick Steves' guide book. They have rooms and short-stay apartments for rent to accommodate tourists. It's worth checking out and will be more affordable than staying in a hotel, particularly if you're staying for more than a week.
+* People who've visited Appsterdam have been successful at booking housing through [AirBnB](http://airbnb.com). Try there first before looking at hotels, which can be quite expensive.
+* If you're interested in potentially house-swapping with an Appsterdammer, we can put the word out on Twitter and see who responds. Just use the hashtag [#Appsterdam](https://twitter.com/search?q=%23Appsterdam).
+* This [bike rental shop](http://frederic.nl) is mentioned in Rick Steves' guide book. They have rooms and short-stay apartments for rent to accommodate tourists. It's worth checking out and will be more affordable than staying in a hotel, particularly if you're staying for more than a week.
 * See also [[Housing Info]].
 
 ## Guidebooks
@@ -17,8 +17,8 @@
 
 ## Transportation
 * A train from Schipol airport to Amsterdam Centraal, the main train station, costs about €4 per person. A taxi costs about €60-65. 
-* At Centraal Station, you can visit the transportation office--the GVB--just outside the station and get yourself an [OV-chipkaart](https://www.ov-chipkaart.nl/aanvragen/welkekaartpastbiju/toeristen/?taal=en). This is a card which you can use for *all* public transportation in the Netherlands for a couple of days or longer. 
-* Biking is, *by far*, the best way to get around the city. There are plenty of bike rental places where you can rent a bike for a day, week, sometimes longer. You can also buy a bike for about €70 at Waterlooplein and other bike shops. Sometimes the bike rental shops also sell bikes, but usually at a higher price (€150 and up) because they've been properly maintained all year.
+* At Centraal Station, you can visit the transportation office--the [GVB](http://en.gvb.nl/pages/home.aspx)--just outside the station and get yourself an [OV-chipkaart](https://www.ov-chipkaart.nl/aanvragen/welkekaartpastbiju/toeristen/?taal=en). This is a card which you can use for *all* public transportation in the Netherlands for a few of days or longer. 
+* _Biking_ is, *by far*, the best way to get around the city. There are plenty of bike rental places where you can rent a bike for a day, week, sometimes longer. You can also buy a bike for about €70 at Waterlooplein and other bike shops. Sometimes the bike rental shops also sell bikes, but usually at a higher price (€150 and up) because they've been properly maintained all year.
 * Need help biking around? Download [@erikpub](http//twitter.com/erikpub)'s app [Bike Like a Local](http://bikelikealocal.nl/).
 
 ## Other tips
@@ -28,6 +28,7 @@
 
 ## Finding other Appsterdammers
 * We hold events every week including a Weekly Wednesday Lunchtime Lecture, weekly bar meetup on Wednesday evenings, Peer Lab for asking your peers technical questions, Bike Brigade to explore the Netherlands by bike, monthly speaker training, monthly pitch training, and 2-3 hands-on workshops each month, plus other social gatherings. All events are listed on our [Meetup](http://meetup.appsterdam.rs).
+* Need a place to work? Come to our Appsterdam HQ where we have [free workspace](https://github.com/Appsterdam/open/blob/12b4160c376d76946132d1d319e983e4899cb0d5/resources/FreeWorkspace.md) for all Appsterdammers.
 
 ## Where to buy a SIM card
 Sim cards are available as sim card-only (with subscription) and sim card-only pre-paid. The former is subscription based which still requires a contract to be signed. The latter can be useful if you only need the card for a short period of time and don't want to tied to a contract. Do note that the calling rates on prepaid cards can be slightly higher compared to subscription cards.
