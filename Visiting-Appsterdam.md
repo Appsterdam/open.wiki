@@ -1,4 +1,5 @@
 ## General resources
+* @agileben wrote an excellent blogpost on "[Your first day in Appsterdam](http://blog.agileben.com/2012/06/your-first-day-in-appsterdam.html)."
 * [Wikitravel](http://wikitravel.org/en/Amsterdam) is an excellent site for all basic information about visiting Amsterdam. They have a nice overview of the different neighborhoods (buurten in Dutch) and some of the main attractions.  
 * For visiting with a toddler, check out [Amsterdam Mamas](http://www.amsterdam-mamas.nl/articles/activitieslist), which lists attractions and includes info about which age group they're geared towards and when they're open, etc.
 * Another excellent resource is [Iamsterdam](http://iamsterdam.com), run by the local government. They cover everything from where to stay, how to get around, things to see, etc. 
