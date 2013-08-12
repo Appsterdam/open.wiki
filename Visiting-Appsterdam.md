@@ -21,11 +21,6 @@
 * _Biking_ is, *by far*, the best way to get around the city. There are plenty of bike rental places where you can rent a bike for a day, week, sometimes longer. You can also buy a bike for about €70 at Waterlooplein and other bike shops. Sometimes the bike rental shops also sell bikes, but usually at a higher price (€150 and up) because they've been properly maintained all year.
 * Need help biking around? Download [@erikpub](http//twitter.com/erikpub)'s app [Bike Like a Local](http://bikelikealocal.nl/).
 
-## Other tips
-* Summer can be quite warm and humid. Rain can happen out of nowhere, as well, so be prepared for that!
-* Eating vegan in restaurants might be a bit challenging. The Dutch love bread, cheese, milk (usually buttermilk), and meat. There are some vegan/vegetarian restaurants, and certainly lots of Indonesian and Asian restaurants where it's easier to eat vegan/vegetarian.
-* Museums: There are over 50 of them in Amsterdam alone! If you're going to be here for a while, get the [Museumkaart](http://www.museumkaart.nl/) (Dutch only). [Info in English.](http://www.amsterdam.info/museums/museumkaart/). This allows you free, or low-cost entry to over 30 museums in Amsterdam, and over 200 in all of the Netherlands. 
-
 ## Finding other Appsterdammers
 * We hold events every week including a Weekly Wednesday Lunchtime Lecture, weekly bar meetup on Wednesday evenings, Peer Lab for asking your peers technical questions, Bike Brigade to explore the Netherlands by bike, monthly speaker training, monthly pitch training, and 2-3 hands-on workshops each month, plus other social gatherings. All events are listed on our [Meetup](http://meetup.appsterdam.rs).
 * Need a place to work? Come to our Appsterdam HQ where we have [free workspace](https://github.com/Appsterdam/open/blob/12b4160c376d76946132d1d319e983e4899cb0d5/resources/FreeWorkspace.md) for all Appsterdammers.
@@ -40,3 +35,9 @@ Sim cards are available as sim card-only (with subscription) and sim card-only p
 * [Simyo](http://www.simyo.nl/) - Low cost sim-only provider that works with the KPN network. 
 * [Lyca Mobile](http://www.lycamobile.com/) - A low cost phone network offering free sim cards with low calling rates. 
 * [Lebara Mobile](http://www.lebara.nl/) - Free sim card for low cost network provider.
+
+## Other tips
+* Summer can be quite warm and humid. Rain can happen out of nowhere, as well, so be prepared for that!
+* Winter's are cold, rainy, and sometimes snowy. If you're lucky, the canals will freeze over so you can go iceskating.
+* Eating vegan in restaurants might be a bit challenging. The Dutch love bread, cheese, milk (usually buttermilk), and meat. There are some vegan/vegetarian restaurants, and certainly lots of Indonesian and Asian restaurants where it's easier to eat vegan/vegetarian.
+* Museums: There are over 50 of them in Amsterdam alone! If you're going to be here for a while, get the [Museumkaart](http://www.museumkaart.nl/) (Dutch only). [Info in English.](http://www.amsterdam.info/museums/museumkaart/). This allows you free, or low-cost entry to over 30 museums in Amsterdam, and over 200 in all of the Netherlands. 
