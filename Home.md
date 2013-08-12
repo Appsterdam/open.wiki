@@ -8,7 +8,10 @@ Welcome to the Open Appsterdam wiki!
 
 ### [[Working in Appsterdam]]
 
+### [[Immigrating to the Netherlands]]
+
 ### [[Shopping]]
+
 
 ## [[GitHub Help]]
 
