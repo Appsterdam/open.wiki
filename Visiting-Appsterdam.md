@@ -28,11 +28,11 @@
 
 ## Where to buy a SIM card
 Sim cards are available as sim card-only (with subscription) and sim card-only pre-paid. The former is subscription based which still requires a contract to be signed. The latter can be useful if you only need the card for a short period of time and don't want to tied to a contract. Do note that the calling rates on prepaid cards can be slightly higher compared to subscription cards.
-* T-mobile - €10/month voice, €10/month data
 * [Bliep](https://www.bliep.nl/) - cheap temporary solution, starting at €0.50 a day (incl. unlimited data & text, voice is €0.25/min.) 
-* Vodafone?
-* KPN
 * An [overview](http://www.alleeneensimkaart.nl/) of various places to buy a simcard only subscription.
+* [T-mobile](http://www.t-mobile.nl/mobiel/simonly) - €10/month voice, €10/month data
+* [Vodafone](https://www.vodafone.nl/shop/mobiel/prepaid/simkaart.shtml)
+* [KPN](http://mobiel.kpn.com/kpn-prepaid/mobiel-internet-prepaid-sim-only-normaal)
 * [Simyo](http://www.simyo.nl/) - Low cost sim-only provider that works with the KPN network. 
 * [Lyca Mobile](http://www.lycamobile.com/) - A low cost phone network offering free sim cards with low calling rates. 
 * [Lebara Mobile](http://www.lebara.nl/) - Free sim card for low cost network provider.
