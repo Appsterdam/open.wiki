@@ -17,6 +17,7 @@
 
 ## Transportation
 * A train from Schipol airport to Amsterdam Centraal, the main train station, costs about €4 per person. A taxi costs about €60-65. 
+* After a long trip the ticket vending machines of the National Railway at Schiphol can be a bit confusion at first, so consider buying your train ticket [online on their website](http://www.ns.nl/en/travellers/home)
 * At Centraal Station, you can visit the transportation office--the [GVB](http://en.gvb.nl/pages/home.aspx)--just outside the station and get yourself an [OV-chipkaart](https://www.ov-chipkaart.nl/aanvragen/welkekaartpastbiju/toeristen/?taal=en). This is a card which you can use for *all* public transportation in the Netherlands for a few of days or longer. 
 * _Biking_ is, *by far*, the best way to get around the city. There are plenty of bike rental places where you can rent a bike for a day, week, sometimes longer. You can also buy a bike for about €70 at Waterlooplein and other bike shops. Sometimes the bike rental shops also sell bikes, but usually at a higher price (€150 and up) because they've been properly maintained all year.
 * [@ratkins](http://twitter.com/ratkins) wrote a great blogpost on "[How to bike in Amsterdam](http://frabjousdei.net/post/29072010893/how-to-bike-in-amsterdam)."
