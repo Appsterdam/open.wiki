@@ -8,7 +8,7 @@
 ## Accommodation
 * People who've visited Appsterdam have been successful at booking housing through [AirBnB](http://airbnb.com). Try there first before looking at hotels, which can be quite expensive.
 * If you're interested in potentially house-swapping with an Appsterdammer, we can put the word out on Twitter and see who responds. Just use the hashtag [#Appsterdam](https://twitter.com/search?q=%23Appsterdam).
-* This [bike rental shop](http://frederic.nl) is mentioned in Rick Steves' guide book. They have rooms and short-stay apartments for rent to accommodate tourists. It's worth checking out and will be more affordable than staying in a hotel, particularly if you're staying for more than a week.
+* [Frederic rent-a-bike](http://frederic.nl) is mentioned in Rick Steves' guide book. They have rooms and short-stay apartments for rent to accommodate tourists. It's worth checking out and will be more affordable than staying in a hotel, particularly if you're staying for more than a week. And, of course, they also rent bikes.
 * See also [[Housing Info]].
 
 ## Guidebooks
