@@ -1,11 +1,7 @@
-## [[Housing Info]]
-
-## [[Visiting Appsterdam]]
-
-## [[Working in Appsterdam]]
-
-### [[Job Search]]
-
-## [[Immigrating to the Netherlands]]
-
-## [[Shopping]]
+* [[Housing Info]]
+* [[Visiting Appsterdam]]
+* [[Working in Appsterdam]]
+  * [[Job Search]]
+* [[Immigrating to the Netherlands]]
+* [[Shopping]]
+* [[The City of Appsterdam Map]]
