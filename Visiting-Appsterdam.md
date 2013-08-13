@@ -22,6 +22,7 @@
 * _Biking_ is, *by far*, the best way to get around the city. There are plenty of bike rental places where you can rent a bike for a day, week, sometimes longer. You can also buy a bike for about €70 at Waterlooplein and other bike shops. Sometimes the bike rental shops also sell bikes, but usually at a higher price (€150 and up) because they've been properly maintained all year.
 * [@ratkins](http://twitter.com/ratkins) wrote a great blogpost on "[How to bike in Amsterdam](http://frabjousdei.net/post/29072010893/how-to-bike-in-amsterdam)."
 * Need more bike tips? Download [@erikpub](http//twitter.com/erikpub)'s app [Bike Like a Local](http://bikelikealocal.nl/).
+* Driving and parking in Amsterdam can be quite the challenge, to say the least. If you need help finding parking, download the [Park Shark app](http://www.parkshark.nl/) created by [Glimworm](http://www.glimworm.com). You can also refer to I amsterdam's [page on parking](http://www.iamsterdam.com/en-GB/experience/plan-your-trip/getting-around/parking/parking-in-amsterdam).
 
 ## Finding other Appsterdammers
 * We hold events every week including a Weekly Wednesday Lunchtime Lecture, weekly bar meetup on Wednesday evenings, Peer Lab for asking your peers technical questions, Bike Brigade to explore the Netherlands by bike, monthly speaker training, monthly pitch training, and 2-3 hands-on workshops each month, plus other social gatherings. All events are listed on our [Meetup](http://meetup.appsterdam.rs).
