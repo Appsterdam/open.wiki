@@ -1,3 +1,3 @@
 See this [page in the repo](https://github.com/Appsterdam/open/blob/master/resources/CityOfAppsterdamMap.geoJSON) for a map with points of interest in Appsterdam.
 
-You can fork the repository and open pull request if you would like to contribute to this map.
+You can fork the repository and open pull request if you would like to contribute to this map or add locations on the [Google Maps version](https://maps.google.com/maps/ms?msid=216133742875578647504.0004dded0a1baa38e053b&msa=0&ll=52.399382,4.915352&spn=0.068081,0.14883&iwloc=0004dded0d27c20e59e16).
