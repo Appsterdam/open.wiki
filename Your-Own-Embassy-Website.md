@@ -2,7 +2,7 @@ If you run one of the Appsterdam Embassies, you can use the [Appsterdam Embassy 
 
 ## Creating Your Website
 
-In order to create your website you can [[fork]] the repository to your own Appsterdam Embassy Organization Page.
+In order to create your website you can [fork](https://help.github.com/articles/fork-a-repo) the repository to your own Appsterdam Embassy Organization Page.
 
 If you do not yet have a organization page for your Embassy you can learn more about setting up on [this help page](https://help.github.com/articles/creating-a-new-organization-account--2).
 
@@ -92,4 +92,3 @@ It will show on the homepage and it will also have it's own unique link.
 ## Contribute
 
 If you want to contribute to the website, fork the repo, make changes and open a pull request.
-
