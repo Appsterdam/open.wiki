@@ -27,6 +27,7 @@
 ### Finding other Appsterdammers
 * We hold events every week including a Weekly Wednesday Lunchtime Lecture, weekly bar meetup on Wednesday evenings, Peer Lab for asking your peers technical questions, Bike Brigade to explore the Netherlands by bike, monthly speaker training, monthly pitch training, and 2-3 hands-on workshops each month, plus other social gatherings. All events are listed on our [Meetup](http://meetup.appsterdam.rs).
 * Need a place to work? Come to our Appsterdam HQ where we have [free workspace](https://github.com/Appsterdam/open/blob/12b4160c376d76946132d1d319e983e4899cb0d5/resources/FreeWorkspace.md) for all Appsterdammers.
+* There are many tech meetups in and around Amsterdam all the time. Check out this [tech events calendar](http://www.bubblefoundry.com/dutch-tech-meetups/), maintained by [@pr1001](http://twitter.com/pr1001).
 
 ### Where to buy a SIM card
 Sim cards are available as sim card-only (with subscription) and sim card-only pre-paid. The former is subscription based which still requires a contract to be signed. The latter can be useful if you only need the card for a short period of time and don't want to tied to a contract. Do note that the calling rates on prepaid cards can be slightly higher compared to subscription cards.
