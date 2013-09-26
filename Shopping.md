@@ -16,7 +16,7 @@ Dutch equivalents to American big brand stores:
 | [Marqt](http://www.marqt.com/), [Biomarkt](http://www.biomarkt.nl/), [Ekoplaza](http://www.ekoplaza.nl/) | Whole Foods | Organic ("biologisch" in Dutch) grocery stores. |
 | [Gamma](https://www.gamma.nl/), [Praxis](http://www.praxis.nl/) | Home Depot | Home improvement and garden supplies. |
 | [Douglas](http://www.douglas.nl/douglas/) | Sephora | Make-up, perfumes, beauty supplies. |
-| [Saturn](http://www.saturn.nl/) | Best Buy | Home electronics and appliances. |
+| [Saturn](http://www.saturn.nl/), [MediaMarkt](http://www.mediamarkt.nl/) | Best Buy | Home electronics and appliances. |
 | [Dobey](http://www.dobey.nl/) | PetSmart | Pet supplies. |
 
 Other helpful links:
