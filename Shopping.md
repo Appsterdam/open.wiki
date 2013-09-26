@@ -18,6 +18,7 @@ Dutch equivalents to American big brand stores:
 | [Douglas](http://www.douglas.nl/douglas/) | Sephora | Make-up, perfumes, beauty supplies. |
 | [Saturn](http://www.saturn.nl/), [MediaMarkt](http://www.mediamarkt.nl/) | Best Buy | Home electronics and appliances. |
 | [Dobey](http://www.dobey.nl/) | PetSmart | Pet supplies. |
+| [Leonidas](http://www.leonidas.com/nl_nl/) (Belgian brand) | See's Chocolates | Very affordable and delicious Belgian chocolates. |
 
 Other helpful links:
 * [Openingstijden.nl](http://www.thuisbezorgd.nl/en/) = Easy search for store opening hours.
