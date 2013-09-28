@@ -7,7 +7,7 @@ In principle the Stichting Appsterdam refunds costs made for its events and acti
 
  1. Upon approval you can make the purchase.
  2. When paying ask for a receipt __on the name of Appsterdam__, with the VAT% and the VAT amount clearly marked. 
- 3. Scan the receipt (+ pin bon, not covering/overlapping receipt details).
+ 3. Scan the receipt (+ "pin bon" not covering/overlapping receipt details).
  5. Send to finance@appsterdam.rs ( **scans, no paperware** ), state your bank account# and name that goes with it.
  4. Your reimbursement will follow ASAP.
 
