@@ -1,7 +1,7 @@
 _How to track and submit expenses for reimbursement by the foundation._
 
 ### Tracking Requirements
-In principle the Stichting Appsterdam refunds costs made for its events and activities. There is one simple rule: you need to announce your purchase upfront at the treasurer ([finance@appsterdam.rs](mailto:finance@appsterdam.rs)) and you need to have received a written approval (mail) before you proceed. Approvals are issued by the treasurer and/or a board member only. 
+In principle the Stichting Appsterdam refunds costs made for its events and activities. There is one simple rule: you need to announce your purchase upfront at the treasurer ([finance@appsterdam.rs](mailto:finance@appsterdam.rs)) and you need a written approval (mail) before you proceed. Approvals are issued by the treasurer and/or board members only. 
 
 ### Submission Procedure
 
