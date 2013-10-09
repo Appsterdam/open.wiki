@@ -5,3 +5,5 @@ Let's face it, public speaking is terrifying. Some people would rather die than 
 * [Speaking of Speaking, Part 2](http://blog.bignerdranch.com/1692-speaking-of-speaking-part-2/). Mark Dalrymple, Big Nerd Ranch.
 * [Conference speaking tips](http://daveaddey.com/?p=947). Dave Addey.
 * [10 things you should NEVER say during presentations](https://www.linkedin.com/today/post/article/20121024124448-258444-10-things-you-should-never-say-during-presentations). Boris Veldhuijzen van Zanten, The Next Web.
+* [How to make your point succinctly and non-boringly](http://boredzo.org/presentation-tips/). Peter Hosey.
+* [Speaking Professionally](http://radiotope.com/Speaking_Professionally). Edward Marczak.
