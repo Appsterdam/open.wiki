@@ -5,6 +5,7 @@ Welcome to the Open Appsterdam wiki!
 * [[Housing Info]]
 * [[Visiting Appsterdam]]
 * [[Working in Appsterdam]]
+* [[Tips on Speaking]]
 * [[Immigrating to the Netherlands]]
 * [[Shopping]]
 * [[The City of Appsterdam Map]]
