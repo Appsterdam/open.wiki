@@ -1,4 +1,4 @@
-Here are a few helpful links for presenters and speakers who need a bit of a nudge to improve their public speaking skills.
+Let's face it, public speaking is terrifying. Some people would rather die than speak in front of a group. But there's hope for you! Here are some helpful resources for aspiring and experienced public speakers.
 
 * Mike Lee's [Meta Presentation](http://youtu.be/6Jidkf7RggU) on YouTube, a presentation on presenting.
 * [Speaking of Speaking, Part 1](http://blog.bignerdranch.com/1271-speaking-of-speaking-part-1/). Mark Dalrymple, Big Nerd Ranch.
