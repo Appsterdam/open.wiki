@@ -2,6 +2,7 @@
 * [[Visiting Appsterdam]]
 * [[Working in Appsterdam]]
   * [[Job Search]]
+* [[Tips on Speaking]]
 * [[Immigrating to the Netherlands]]
 * [[Shopping]]
 * [[The City of Appsterdam Map]]
