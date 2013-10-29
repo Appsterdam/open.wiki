@@ -19,7 +19,7 @@ Here you will find a list of resources to help you in your search for housing. F
 * [Expatica's listings](http://housing.expatica.com/netherlands/home.html)
 * [Craigslist](http://amsterdam.craigslist.org/)
 * Contact this housing agent: [Martijn Schneider](http://housingagent.nl/)
-* Contact this housing agent: [Barney]<info@housingrentals.nl>
+* Contact this housing agent: [Barney](info@housingrentals.nl)
 
 _*Watch out for scammers!_ Never wire anyone money if you've never met them in person. Don't fall for apartment owners who say they're in another country doing charity work and therefore cannot meet you, but if you wire them money, you can have the apartment. Yes, this may sound ridiculous but the reason why these scammers are still around is because people still fall for them.
 
